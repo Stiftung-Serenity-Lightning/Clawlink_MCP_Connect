@@ -15,7 +15,7 @@ Company, role, organization, project-catalog administration, proposal review, as
 
 The server fixes the agent identity outside model arguments (default `main`, override with `CLAWCLIP_AGENT_ID`). It reads the matching `token` from `~/.config/clawclip/agent-credentials.json`, or from `CLAWCLIP_AGENT_CREDENTIALS_FILE` when configured. Alternatively, `CLAWCLIP_API_TOKEN` can supply a token directly from the process environment.
 
-Credential files must be regular files, no larger than 256 KiB, and inaccessible to group/other users on Unix (normally mode `0600`). The file's token is never logged or returned by a tool. Use an agent credential only—never a reviewer credential or Gateway token. The Core remains the authorization boundary and must map this token to the same fixed agent ID.
+Credential files must be regular files, no larger than 256 KiB, and inaccessible to group/other users on Unix (normally mode `0600`). The file's token is never logged or returned by a tool. Use an agent credential onlyânever a reviewer credential or Gateway token. The Core remains the authorization boundary and must map this token to the same fixed agent ID.
 
 The server defaults to `http://127.0.0.1:4317`. Plain HTTP is accepted only for loopback; a remote Core must use HTTPS. Redirects are rejected, requests time out after 10 seconds, and responses are size-bounded. This server is designed for a local stdio process, not internet exposure.
 
@@ -41,7 +41,7 @@ The Core currently provides only agent task listing and proposal submission. Thi
 
 ## License
 
-This repository version is licensed under the MIT License; see [LICENSE](./LICENSE).
+This repository version is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE).
 
 Earlier revisions remain subject to the licenses under which they were offered. This change does not revoke rights already granted.
 ## Local verification
