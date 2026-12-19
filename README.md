@@ -39,6 +39,8 @@ The server implements MCP JSON-RPC over stdio with `initialize`, `ping`, `tools/
 
 The Core currently provides only agent task listing and proposal submission. This connector cannot create the requested company `Clowy's Projects` or register a CEO role; that requires a separately authorized Core data model/API and review workflow.
 
+Maintainers can inspect the repository's Actions tab for dispatch workflow run status.
+
 ## License
 
 This repository version is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE).
